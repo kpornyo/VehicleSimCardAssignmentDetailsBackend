@@ -1,0 +1,6 @@
+@VehicleSimCardAssignmentDetailsBackend_HostAddress = http://localhost:5286
+
+GET {{VehicleSimCardAssignmentDetailsBackend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
